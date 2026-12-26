@@ -1,0 +1,31 @@
+Software_ID,Software_Name,Category,Official_Website
+S001,Slack,Communication,https://slack.com
+S002,Microsoft Teams,Communication,https://microsoft.com
+S003,Zoom,Communication,https://zoom.us
+S004,Google Workspace,Productivity,https://workspace.google.com
+S005,Microsoft 365,Productivity,https://microsoft.com
+S006,Notion,Productivity,https://notion.com
+S007,Evernote,Productivity,https://evernote.com
+S008,Jira,Project Management,https://atlassian.com
+S009,Trello,Project Management,https://trello.com
+S010,Asana,Project Management,https://asana.com
+S011,Monday.com,Project Management,https://monday.com
+S012,ClickUp,Project Management,https://clickup.com
+S013,GitHub,Development,https://github.com
+S014,GitLab,Development,https://gitlab.com
+S015,Bitbucket,Development,https://bitbucket.org
+S016,Postman,Development,https://postman.com
+S017,Canva,Design,https://canva.com
+S018,Figma,Design,https://figma.com
+S019,Adobe Express,Design,https://adobe.com
+S020,Dropbox,Cloud Storage,https://dropbox.com
+S021,Box,Cloud Storage,https://box.com
+S022,Google Drive,Cloud Storage,https://drive.google.com
+S023,ChatGPT,AI Tools,https://chatgpt.com
+S024,Claude,AI Tools,https://claude.ai
+S025,Perplexity,AI Tools,https://perplexity.ai
+S026,Grammarly,AI Tools,https://grammarly.com
+S027,HubSpot,CRM,https://hubspot.com
+S028,Salesforce,CRM,https://salesforce.com
+S029,Zoho CRM,CRM,https://zoho.com/crm
+S030,Freshsales,CRM,https://freshworks.com

@@ -1,0 +1,311 @@
+Plan_ID,Software_ID,Software_Name,Category,Plan_Name,Pricing_Model,Annual_Cost_Annual_Billing_INR,Max_Users,Is_Unlimited_Users,User_Limit_Status,Team_Size,Eligibility_Status,Estimated_Annual_Cost_INR,Capacity_Screened_Cost_INR
+P002,S001,Slack,Communication,Pro,Per User,2943.0,,False,Unknown,5,Requires Verification,14715.0,
+P002,S001,Slack,Communication,Pro,Per User,2943.0,,False,Unknown,10,Requires Verification,29430.0,
+P002,S001,Slack,Communication,Pro,Per User,2943.0,,False,Unknown,25,Requires Verification,73575.0,
+P002,S001,Slack,Communication,Pro,Per User,2943.0,,False,Unknown,50,Requires Verification,147150.0,
+P002,S001,Slack,Communication,Pro,Per User,2943.0,,False,Unknown,100,Requires Verification,294300.0,
+P003,S001,Slack,Communication,Business+,Per User,6685.2,,False,Unknown,5,Requires Verification,33426.0,
+P003,S001,Slack,Communication,Business+,Per User,6685.2,,False,Unknown,10,Requires Verification,66852.0,
+P003,S001,Slack,Communication,Business+,Per User,6685.2,,False,Unknown,25,Requires Verification,167130.0,
+P003,S001,Slack,Communication,Business+,Per User,6685.2,,False,Unknown,50,Requires Verification,334260.0,
+P003,S001,Slack,Communication,Business+,Per User,6685.2,,False,Unknown,100,Requires Verification,668520.0,
+P005,S002,Microsoft Teams,Communication,Teams Essentials,Per User,1380.0,300,False,Recorded Limit,5,Within Recorded Limit,6900.0,6900.0
+P005,S002,Microsoft Teams,Communication,Teams Essentials,Per User,1380.0,300,False,Recorded Limit,10,Within Recorded Limit,13800.0,13800.0
+P005,S002,Microsoft Teams,Communication,Teams Essentials,Per User,1380.0,300,False,Recorded Limit,25,Within Recorded Limit,34500.0,34500.0
+P005,S002,Microsoft Teams,Communication,Teams Essentials,Per User,1380.0,300,False,Recorded Limit,50,Within Recorded Limit,69000.0,69000.0
+P005,S002,Microsoft Teams,Communication,Teams Essentials,Per User,1380.0,300,False,Recorded Limit,100,Within Recorded Limit,138000.0,138000.0
+P006,S005,Microsoft 365,Productivity,Business Basic with Teams,Per User,2040.0,300,False,Recorded Limit,5,Within Recorded Limit,10200.0,10200.0
+P006,S005,Microsoft 365,Productivity,Business Basic with Teams,Per User,2040.0,300,False,Recorded Limit,10,Within Recorded Limit,20400.0,20400.0
+P006,S005,Microsoft 365,Productivity,Business Basic with Teams,Per User,2040.0,300,False,Recorded Limit,25,Within Recorded Limit,51000.0,51000.0
+P006,S005,Microsoft 365,Productivity,Business Basic with Teams,Per User,2040.0,300,False,Recorded Limit,50,Within Recorded Limit,102000.0,102000.0
+P006,S005,Microsoft 365,Productivity,Business Basic with Teams,Per User,2040.0,300,False,Recorded Limit,100,Within Recorded Limit,204000.0,204000.0
+P007,S005,Microsoft 365,Productivity,Business Standard with Copilot and Teams,Per User,23460.0,300,False,Recorded Limit,5,Within Recorded Limit,117300.0,117300.0
+P007,S005,Microsoft 365,Productivity,Business Standard with Copilot and Teams,Per User,23460.0,300,False,Recorded Limit,10,Within Recorded Limit,234600.0,234600.0
+P007,S005,Microsoft 365,Productivity,Business Standard with Copilot and Teams,Per User,23460.0,300,False,Recorded Limit,25,Within Recorded Limit,586500.0,586500.0
+P007,S005,Microsoft 365,Productivity,Business Standard with Copilot and Teams,Per User,23460.0,300,False,Recorded Limit,50,Within Recorded Limit,1173000.0,1173000.0
+P007,S005,Microsoft 365,Productivity,Business Standard with Copilot and Teams,Per User,23460.0,300,False,Recorded Limit,100,Within Recorded Limit,2346000.0,2346000.0
+P009,S003,Zoom,Communication,Pro,Per User,14871.0,99,False,Recorded Limit,5,Within Recorded Limit,74355.0,74355.0
+P009,S003,Zoom,Communication,Pro,Per User,14871.0,99,False,Recorded Limit,10,Within Recorded Limit,148710.0,148710.0
+P009,S003,Zoom,Communication,Pro,Per User,14871.0,99,False,Recorded Limit,25,Within Recorded Limit,371775.0,371775.0
+P009,S003,Zoom,Communication,Pro,Per User,14871.0,99,False,Recorded Limit,50,Within Recorded Limit,743550.0,743550.0
+P009,S003,Zoom,Communication,Pro,Per User,14871.0,99,False,Recorded Limit,100,Exceeds Recorded Limit,1487100.0,
+P010,S003,Zoom,Communication,Business,Per User,20451.0,250,False,Recorded Limit,5,Within Recorded Limit,102255.0,102255.0
+P010,S003,Zoom,Communication,Business,Per User,20451.0,250,False,Recorded Limit,10,Within Recorded Limit,204510.0,204510.0
+P010,S003,Zoom,Communication,Business,Per User,20451.0,250,False,Recorded Limit,25,Within Recorded Limit,511275.0,511275.0
+P010,S003,Zoom,Communication,Business,Per User,20451.0,250,False,Recorded Limit,50,Within Recorded Limit,1022550.0,1022550.0
+P010,S003,Zoom,Communication,Business,Per User,20451.0,250,False,Recorded Limit,100,Within Recorded Limit,2045100.0,2045100.0
+P012,S004,Google Workspace,Productivity,Base,Per User,594.0,20,False,Recorded Limit,5,Within Recorded Limit,2970.0,2970.0
+P012,S004,Google Workspace,Productivity,Base,Per User,594.0,20,False,Recorded Limit,10,Within Recorded Limit,5940.0,5940.0
+P012,S004,Google Workspace,Productivity,Base,Per User,594.0,20,False,Recorded Limit,25,Exceeds Recorded Limit,14850.0,
+P012,S004,Google Workspace,Productivity,Base,Per User,594.0,20,False,Recorded Limit,50,Exceeds Recorded Limit,29700.0,
+P012,S004,Google Workspace,Productivity,Base,Per User,594.0,20,False,Recorded Limit,100,Exceeds Recorded Limit,59400.0,
+P013,S004,Google Workspace,Productivity,Starter,Per User,3240.0,300,False,Recorded Limit,5,Within Recorded Limit,16200.0,16200.0
+P013,S004,Google Workspace,Productivity,Starter,Per User,3240.0,300,False,Recorded Limit,10,Within Recorded Limit,32400.0,32400.0
+P013,S004,Google Workspace,Productivity,Starter,Per User,3240.0,300,False,Recorded Limit,25,Within Recorded Limit,81000.0,81000.0
+P013,S004,Google Workspace,Productivity,Starter,Per User,3240.0,300,False,Recorded Limit,50,Within Recorded Limit,162000.0,162000.0
+P013,S004,Google Workspace,Productivity,Starter,Per User,3240.0,300,False,Recorded Limit,100,Within Recorded Limit,324000.0,324000.0
+P014,S004,Google Workspace,Productivity,Standard,Per User,10368.0,300,False,Recorded Limit,5,Within Recorded Limit,51840.0,51840.0
+P014,S004,Google Workspace,Productivity,Standard,Per User,10368.0,300,False,Recorded Limit,10,Within Recorded Limit,103680.0,103680.0
+P014,S004,Google Workspace,Productivity,Standard,Per User,10368.0,300,False,Recorded Limit,25,Within Recorded Limit,259200.0,259200.0
+P014,S004,Google Workspace,Productivity,Standard,Per User,10368.0,300,False,Recorded Limit,50,Within Recorded Limit,518400.0,518400.0
+P014,S004,Google Workspace,Productivity,Standard,Per User,10368.0,300,False,Recorded Limit,100,Within Recorded Limit,1036800.0,1036800.0
+P016,S005,Microsoft 365,Productivity,Business Premium with Copilot,Per User,31920.0,300,False,Recorded Limit,5,Within Recorded Limit,159600.0,159600.0
+P016,S005,Microsoft 365,Productivity,Business Premium with Copilot,Per User,31920.0,300,False,Recorded Limit,10,Within Recorded Limit,319200.0,319200.0
+P016,S005,Microsoft 365,Productivity,Business Premium with Copilot,Per User,31920.0,300,False,Recorded Limit,25,Within Recorded Limit,798000.0,798000.0
+P016,S005,Microsoft 365,Productivity,Business Premium with Copilot,Per User,31920.0,300,False,Recorded Limit,50,Within Recorded Limit,1596000.0,1596000.0
+P016,S005,Microsoft 365,Productivity,Business Premium with Copilot,Per User,31920.0,300,False,Recorded Limit,100,Within Recorded Limit,3192000.0,3192000.0
+P018,S006,Notion,Productivity,Plus,Per User,10800.0,,False,Unknown,5,Requires Verification,54000.0,
+P018,S006,Notion,Productivity,Plus,Per User,10800.0,,False,Unknown,10,Requires Verification,108000.0,
+P018,S006,Notion,Productivity,Plus,Per User,10800.0,,False,Unknown,25,Requires Verification,270000.0,
+P018,S006,Notion,Productivity,Plus,Per User,10800.0,,False,Unknown,50,Requires Verification,540000.0,
+P018,S006,Notion,Productivity,Plus,Per User,10800.0,,False,Unknown,100,Requires Verification,1080000.0,
+P019,S006,Notion,Productivity,Business,Per User,21600.0,,False,Unknown,5,Requires Verification,108000.0,
+P019,S006,Notion,Productivity,Business,Per User,21600.0,,False,Unknown,10,Requires Verification,216000.0,
+P019,S006,Notion,Productivity,Business,Per User,21600.0,,False,Unknown,25,Requires Verification,540000.0,
+P019,S006,Notion,Productivity,Business,Per User,21600.0,,False,Unknown,50,Requires Verification,1080000.0,
+P019,S006,Notion,Productivity,Business,Per User,21600.0,,False,Unknown,100,Requires Verification,2160000.0,
+P022,S009,Trello,Project Management,Standard,Per User,5400.0,,True,Unlimited,5,Within Recorded Limit,27000.0,27000.0
+P022,S009,Trello,Project Management,Standard,Per User,5400.0,,True,Unlimited,10,Within Recorded Limit,54000.0,54000.0
+P022,S009,Trello,Project Management,Standard,Per User,5400.0,,True,Unlimited,25,Within Recorded Limit,135000.0,135000.0
+P022,S009,Trello,Project Management,Standard,Per User,5400.0,,True,Unlimited,50,Within Recorded Limit,270000.0,270000.0
+P022,S009,Trello,Project Management,Standard,Per User,5400.0,,True,Unlimited,100,Within Recorded Limit,540000.0,540000.0
+P023,S009,Trello,Project Management,Premium,Per User,10800.0,,True,Unlimited,5,Within Recorded Limit,54000.0,54000.0
+P023,S009,Trello,Project Management,Premium,Per User,10800.0,,True,Unlimited,10,Within Recorded Limit,108000.0,108000.0
+P023,S009,Trello,Project Management,Premium,Per User,10800.0,,True,Unlimited,25,Within Recorded Limit,270000.0,270000.0
+P023,S009,Trello,Project Management,Premium,Per User,10800.0,,True,Unlimited,50,Within Recorded Limit,540000.0,540000.0
+P023,S009,Trello,Project Management,Premium,Per User,10800.0,,True,Unlimited,100,Within Recorded Limit,1080000.0,1080000.0
+P024,S009,Trello,Project Management,Enterprise,Per User,18900.0,,True,Unlimited,5,Within Recorded Limit,94500.0,94500.0
+P024,S009,Trello,Project Management,Enterprise,Per User,18900.0,,True,Unlimited,10,Within Recorded Limit,189000.0,189000.0
+P024,S009,Trello,Project Management,Enterprise,Per User,18900.0,,True,Unlimited,25,Within Recorded Limit,472500.0,472500.0
+P024,S009,Trello,Project Management,Enterprise,Per User,18900.0,,True,Unlimited,50,Within Recorded Limit,945000.0,945000.0
+P024,S009,Trello,Project Management,Enterprise,Per User,18900.0,,True,Unlimited,100,Within Recorded Limit,1890000.0,1890000.0
+P026,S010,Asana,Project Management,Starter,Per User,11869.2,,True,Unlimited,5,Within Recorded Limit,59346.0,59346.0
+P026,S010,Asana,Project Management,Starter,Per User,11869.2,,True,Unlimited,10,Within Recorded Limit,118692.0,118692.0
+P026,S010,Asana,Project Management,Starter,Per User,11869.2,,True,Unlimited,25,Within Recorded Limit,296730.0,296730.0
+P026,S010,Asana,Project Management,Starter,Per User,11869.2,,True,Unlimited,50,Within Recorded Limit,593460.0,593460.0
+P026,S010,Asana,Project Management,Starter,Per User,11869.2,,True,Unlimited,100,Within Recorded Limit,1186920.0,1186920.0
+P027,S010,Asana,Project Management,Advanced,Per User,26989.2,,True,Unlimited,5,Within Recorded Limit,134946.0,134946.0
+P027,S010,Asana,Project Management,Advanced,Per User,26989.2,,True,Unlimited,10,Within Recorded Limit,269892.0,269892.0
+P027,S010,Asana,Project Management,Advanced,Per User,26989.2,,True,Unlimited,25,Within Recorded Limit,674730.0,674730.0
+P027,S010,Asana,Project Management,Advanced,Per User,26989.2,,True,Unlimited,50,Within Recorded Limit,1349460.0,1349460.0
+P027,S010,Asana,Project Management,Advanced,Per User,26989.2,,True,Unlimited,100,Within Recorded Limit,2698920.0,2698920.0
+P030,S007,Evernote,Productivity,Starter,Per User,2998.92,1,False,Recorded Limit,5,Exceeds Recorded Limit,14994.6,
+P030,S007,Evernote,Productivity,Starter,Per User,2998.92,1,False,Recorded Limit,10,Exceeds Recorded Limit,29989.2,
+P030,S007,Evernote,Productivity,Starter,Per User,2998.92,1,False,Recorded Limit,25,Exceeds Recorded Limit,74973.0,
+P030,S007,Evernote,Productivity,Starter,Per User,2998.92,1,False,Recorded Limit,50,Exceeds Recorded Limit,149946.0,
+P030,S007,Evernote,Productivity,Starter,Per User,2998.92,1,False,Recorded Limit,100,Exceeds Recorded Limit,299892.0,
+P031,S007,Evernote,Productivity,Advanced,Per User,7698.96,1,False,Recorded Limit,5,Exceeds Recorded Limit,38494.8,
+P031,S007,Evernote,Productivity,Advanced,Per User,7698.96,1,False,Recorded Limit,10,Exceeds Recorded Limit,76989.6,
+P031,S007,Evernote,Productivity,Advanced,Per User,7698.96,1,False,Recorded Limit,25,Exceeds Recorded Limit,192474.0,
+P031,S007,Evernote,Productivity,Advanced,Per User,7698.96,1,False,Recorded Limit,50,Exceeds Recorded Limit,384948.0,
+P031,S007,Evernote,Productivity,Advanced,Per User,7698.96,1,False,Recorded Limit,100,Exceeds Recorded Limit,769896.0,
+P039,S011,Monday.com,Project Management,Basic,Per User,9720.0,,False,Unknown,5,Requires Verification,48600.0,
+P039,S011,Monday.com,Project Management,Basic,Per User,9720.0,,False,Unknown,10,Requires Verification,97200.0,
+P039,S011,Monday.com,Project Management,Basic,Per User,9720.0,,False,Unknown,25,Requires Verification,243000.0,
+P039,S011,Monday.com,Project Management,Basic,Per User,9720.0,,False,Unknown,50,Requires Verification,486000.0,
+P039,S011,Monday.com,Project Management,Basic,Per User,9720.0,,False,Unknown,100,Requires Verification,972000.0,
+P040,S011,Monday.com,Project Management,Standard,Per User,12960.0,,False,Unknown,5,Requires Verification,64800.0,
+P040,S011,Monday.com,Project Management,Standard,Per User,12960.0,,False,Unknown,10,Requires Verification,129600.0,
+P040,S011,Monday.com,Project Management,Standard,Per User,12960.0,,False,Unknown,25,Requires Verification,324000.0,
+P040,S011,Monday.com,Project Management,Standard,Per User,12960.0,,False,Unknown,50,Requires Verification,648000.0,
+P040,S011,Monday.com,Project Management,Standard,Per User,12960.0,,False,Unknown,100,Requires Verification,1296000.0,
+P041,S011,Monday.com,Project Management,Pro,Per User,20520.0,,False,Unknown,5,Requires Verification,102600.0,
+P041,S011,Monday.com,Project Management,Pro,Per User,20520.0,,False,Unknown,10,Requires Verification,205200.0,
+P041,S011,Monday.com,Project Management,Pro,Per User,20520.0,,False,Unknown,25,Requires Verification,513000.0,
+P041,S011,Monday.com,Project Management,Pro,Per User,20520.0,,False,Unknown,50,Requires Verification,1026000.0,
+P041,S011,Monday.com,Project Management,Pro,Per User,20520.0,,False,Unknown,100,Requires Verification,2052000.0,
+P044,S012,ClickUp,Project Management,Core,Per User,9720.0,,False,Unknown,5,Requires Verification,48600.0,
+P044,S012,ClickUp,Project Management,Core,Per User,9720.0,,False,Unknown,10,Requires Verification,97200.0,
+P044,S012,ClickUp,Project Management,Core,Per User,9720.0,,False,Unknown,25,Requires Verification,243000.0,
+P044,S012,ClickUp,Project Management,Core,Per User,9720.0,,False,Unknown,50,Requires Verification,486000.0,
+P044,S012,ClickUp,Project Management,Core,Per User,9720.0,,False,Unknown,100,Requires Verification,972000.0,
+P045,S012,ClickUp,Project Management,Business,Per User,18360.0,,False,Unknown,5,Requires Verification,91800.0,
+P045,S012,ClickUp,Project Management,Business,Per User,18360.0,,False,Unknown,10,Requires Verification,183600.0,
+P045,S012,ClickUp,Project Management,Business,Per User,18360.0,,False,Unknown,25,Requires Verification,459000.0,
+P045,S012,ClickUp,Project Management,Business,Per User,18360.0,,False,Unknown,50,Requires Verification,918000.0,
+P045,S012,ClickUp,Project Management,Business,Per User,18360.0,,False,Unknown,100,Requires Verification,1836000.0,
+P047,S012,ClickUp,Project Management,MAX,Per User,108000.0,,False,Unknown,5,Requires Verification,540000.0,
+P047,S012,ClickUp,Project Management,MAX,Per User,108000.0,,False,Unknown,10,Requires Verification,1080000.0,
+P047,S012,ClickUp,Project Management,MAX,Per User,108000.0,,False,Unknown,25,Requires Verification,2700000.0,
+P047,S012,ClickUp,Project Management,MAX,Per User,108000.0,,False,Unknown,50,Requires Verification,5400000.0,
+P047,S012,ClickUp,Project Management,MAX,Per User,108000.0,,False,Unknown,100,Requires Verification,10800000.0,
+P058,S016,Postman,Development,Solo,Per User,9720.0,1,False,Recorded Limit,5,Exceeds Recorded Limit,48600.0,
+P058,S016,Postman,Development,Solo,Per User,9720.0,1,False,Recorded Limit,10,Exceeds Recorded Limit,97200.0,
+P058,S016,Postman,Development,Solo,Per User,9720.0,1,False,Recorded Limit,25,Exceeds Recorded Limit,243000.0,
+P058,S016,Postman,Development,Solo,Per User,9720.0,1,False,Recorded Limit,50,Exceeds Recorded Limit,486000.0,
+P058,S016,Postman,Development,Solo,Per User,9720.0,1,False,Recorded Limit,100,Exceeds Recorded Limit,972000.0,
+P059,S016,Postman,Development,Team,Per User,20520.0,,True,Unlimited,5,Within Recorded Limit,102600.0,102600.0
+P059,S016,Postman,Development,Team,Per User,20520.0,,True,Unlimited,10,Within Recorded Limit,205200.0,205200.0
+P059,S016,Postman,Development,Team,Per User,20520.0,,True,Unlimited,25,Within Recorded Limit,513000.0,513000.0
+P059,S016,Postman,Development,Team,Per User,20520.0,,True,Unlimited,50,Within Recorded Limit,1026000.0,1026000.0
+P059,S016,Postman,Development,Team,Per User,20520.0,,True,Unlimited,100,Within Recorded Limit,2052000.0,2052000.0
+P066,S018,Figma,Design,Professional - Full Seat,Per Seat,17280.0,,False,Unknown,5,Requires Verification,86400.0,
+P066,S018,Figma,Design,Professional - Full Seat,Per Seat,17280.0,,False,Unknown,10,Requires Verification,172800.0,
+P066,S018,Figma,Design,Professional - Full Seat,Per Seat,17280.0,,False,Unknown,25,Requires Verification,432000.0,
+P066,S018,Figma,Design,Professional - Full Seat,Per Seat,17280.0,,False,Unknown,50,Requires Verification,864000.0,
+P066,S018,Figma,Design,Professional - Full Seat,Per Seat,17280.0,,False,Unknown,100,Requires Verification,1728000.0,
+P067,S018,Figma,Design,Professional - Dev Seat,Per Seat,12960.0,,False,Unknown,5,Requires Verification,64800.0,
+P067,S018,Figma,Design,Professional - Dev Seat,Per Seat,12960.0,,False,Unknown,10,Requires Verification,129600.0,
+P067,S018,Figma,Design,Professional - Dev Seat,Per Seat,12960.0,,False,Unknown,25,Requires Verification,324000.0,
+P067,S018,Figma,Design,Professional - Dev Seat,Per Seat,12960.0,,False,Unknown,50,Requires Verification,648000.0,
+P067,S018,Figma,Design,Professional - Dev Seat,Per Seat,12960.0,,False,Unknown,100,Requires Verification,1296000.0,
+P068,S018,Figma,Design,Professional - Collab Seat,Per Seat,3240.0,,False,Unknown,5,Requires Verification,16200.0,
+P068,S018,Figma,Design,Professional - Collab Seat,Per Seat,3240.0,,False,Unknown,10,Requires Verification,32400.0,
+P068,S018,Figma,Design,Professional - Collab Seat,Per Seat,3240.0,,False,Unknown,25,Requires Verification,81000.0,
+P068,S018,Figma,Design,Professional - Collab Seat,Per Seat,3240.0,,False,Unknown,50,Requires Verification,162000.0,
+P068,S018,Figma,Design,Professional - Collab Seat,Per Seat,3240.0,,False,Unknown,100,Requires Verification,324000.0,
+P069,S018,Figma,Design,Organization - Full Seat,Per Seat,59400.0,,False,Unknown,5,Requires Verification,297000.0,
+P069,S018,Figma,Design,Organization - Full Seat,Per Seat,59400.0,,False,Unknown,10,Requires Verification,594000.0,
+P069,S018,Figma,Design,Organization - Full Seat,Per Seat,59400.0,,False,Unknown,25,Requires Verification,1485000.0,
+P069,S018,Figma,Design,Organization - Full Seat,Per Seat,59400.0,,False,Unknown,50,Requires Verification,2970000.0,
+P069,S018,Figma,Design,Organization - Full Seat,Per Seat,59400.0,,False,Unknown,100,Requires Verification,5940000.0,
+P070,S018,Figma,Design,Organization - Dev Seat,Per Seat,27000.0,,False,Unknown,5,Requires Verification,135000.0,
+P070,S018,Figma,Design,Organization - Dev Seat,Per Seat,27000.0,,False,Unknown,10,Requires Verification,270000.0,
+P070,S018,Figma,Design,Organization - Dev Seat,Per Seat,27000.0,,False,Unknown,25,Requires Verification,675000.0,
+P070,S018,Figma,Design,Organization - Dev Seat,Per Seat,27000.0,,False,Unknown,50,Requires Verification,1350000.0,
+P070,S018,Figma,Design,Organization - Dev Seat,Per Seat,27000.0,,False,Unknown,100,Requires Verification,2700000.0,
+P071,S018,Figma,Design,Organization - Collab Seat,Per Seat,5400.0,,False,Unknown,5,Requires Verification,27000.0,
+P071,S018,Figma,Design,Organization - Collab Seat,Per Seat,5400.0,,False,Unknown,10,Requires Verification,54000.0,
+P071,S018,Figma,Design,Organization - Collab Seat,Per Seat,5400.0,,False,Unknown,25,Requires Verification,135000.0,
+P071,S018,Figma,Design,Organization - Collab Seat,Per Seat,5400.0,,False,Unknown,50,Requires Verification,270000.0,
+P071,S018,Figma,Design,Organization - Collab Seat,Per Seat,5400.0,,False,Unknown,100,Requires Verification,540000.0,
+P072,S018,Figma,Design,Enterprise - Full Seat,Per Seat,97200.0,,False,Unknown,5,Requires Verification,486000.0,
+P072,S018,Figma,Design,Enterprise - Full Seat,Per Seat,97200.0,,False,Unknown,10,Requires Verification,972000.0,
+P072,S018,Figma,Design,Enterprise - Full Seat,Per Seat,97200.0,,False,Unknown,25,Requires Verification,2430000.0,
+P072,S018,Figma,Design,Enterprise - Full Seat,Per Seat,97200.0,,False,Unknown,50,Requires Verification,4860000.0,
+P072,S018,Figma,Design,Enterprise - Full Seat,Per Seat,97200.0,,False,Unknown,100,Requires Verification,9720000.0,
+P073,S018,Figma,Design,Enterprise - Dev Seat,Per Seat,37800.0,,False,Unknown,5,Requires Verification,189000.0,
+P073,S018,Figma,Design,Enterprise - Dev Seat,Per Seat,37800.0,,False,Unknown,10,Requires Verification,378000.0,
+P073,S018,Figma,Design,Enterprise - Dev Seat,Per Seat,37800.0,,False,Unknown,25,Requires Verification,945000.0,
+P073,S018,Figma,Design,Enterprise - Dev Seat,Per Seat,37800.0,,False,Unknown,50,Requires Verification,1890000.0,
+P073,S018,Figma,Design,Enterprise - Dev Seat,Per Seat,37800.0,,False,Unknown,100,Requires Verification,3780000.0,
+P074,S018,Figma,Design,Enterprise - Collab Seat,Per Seat,5400.0,,False,Unknown,5,Requires Verification,27000.0,
+P074,S018,Figma,Design,Enterprise - Collab Seat,Per Seat,5400.0,,False,Unknown,10,Requires Verification,54000.0,
+P074,S018,Figma,Design,Enterprise - Collab Seat,Per Seat,5400.0,,False,Unknown,25,Requires Verification,135000.0,
+P074,S018,Figma,Design,Enterprise - Collab Seat,Per Seat,5400.0,,False,Unknown,50,Requires Verification,270000.0,
+P074,S018,Figma,Design,Enterprise - Collab Seat,Per Seat,5400.0,,False,Unknown,100,Requires Verification,540000.0,
+P078,S020,Dropbox,Cloud Storage,Basic Extra,Per User,1069.2,1,False,Recorded Limit,5,Exceeds Recorded Limit,5346.0,
+P078,S020,Dropbox,Cloud Storage,Basic Extra,Per User,1069.2,1,False,Recorded Limit,10,Exceeds Recorded Limit,10692.0,
+P078,S020,Dropbox,Cloud Storage,Basic Extra,Per User,1069.2,1,False,Recorded Limit,25,Exceeds Recorded Limit,26730.0,
+P078,S020,Dropbox,Cloud Storage,Basic Extra,Per User,1069.2,1,False,Recorded Limit,50,Exceeds Recorded Limit,53460.0,
+P078,S020,Dropbox,Cloud Storage,Basic Extra,Per User,1069.2,1,False,Recorded Limit,100,Exceeds Recorded Limit,106920.0,
+P079,S020,Dropbox,Cloud Storage,Plus,Per User,10789.2,1,False,Recorded Limit,5,Exceeds Recorded Limit,53946.0,
+P079,S020,Dropbox,Cloud Storage,Plus,Per User,10789.2,1,False,Recorded Limit,10,Exceeds Recorded Limit,107892.0,
+P079,S020,Dropbox,Cloud Storage,Plus,Per User,10789.2,1,False,Recorded Limit,25,Exceeds Recorded Limit,269730.0,
+P079,S020,Dropbox,Cloud Storage,Plus,Per User,10789.2,1,False,Recorded Limit,50,Exceeds Recorded Limit,539460.0,
+P079,S020,Dropbox,Cloud Storage,Plus,Per User,10789.2,1,False,Recorded Limit,100,Exceeds Recorded Limit,1078920.0,
+P080,S020,Dropbox,Cloud Storage,Standard,Per User,16200.0,,False,Unknown,5,Requires Verification,81000.0,
+P080,S020,Dropbox,Cloud Storage,Standard,Per User,16200.0,,False,Unknown,10,Requires Verification,162000.0,
+P080,S020,Dropbox,Cloud Storage,Standard,Per User,16200.0,,False,Unknown,25,Requires Verification,405000.0,
+P080,S020,Dropbox,Cloud Storage,Standard,Per User,16200.0,,False,Unknown,50,Requires Verification,810000.0,
+P080,S020,Dropbox,Cloud Storage,Standard,Per User,16200.0,,False,Unknown,100,Requires Verification,1620000.0,
+P081,S020,Dropbox,Cloud Storage,Advanced,Per User,25920.0,,False,Unknown,5,Requires Verification,129600.0,
+P081,S020,Dropbox,Cloud Storage,Advanced,Per User,25920.0,,False,Unknown,10,Requires Verification,259200.0,
+P081,S020,Dropbox,Cloud Storage,Advanced,Per User,25920.0,,False,Unknown,25,Requires Verification,648000.0,
+P081,S020,Dropbox,Cloud Storage,Advanced,Per User,25920.0,,False,Unknown,50,Requires Verification,1296000.0,
+P081,S020,Dropbox,Cloud Storage,Advanced,Per User,25920.0,,False,Unknown,100,Requires Verification,2592000.0,
+P082,S021,Box,Cloud Storage,Business,Per User,13920.0,,True,Unlimited,5,Within Recorded Limit,69600.0,69600.0
+P082,S021,Box,Cloud Storage,Business,Per User,13920.0,,True,Unlimited,10,Within Recorded Limit,139200.0,139200.0
+P082,S021,Box,Cloud Storage,Business,Per User,13920.0,,True,Unlimited,25,Within Recorded Limit,348000.0,348000.0
+P082,S021,Box,Cloud Storage,Business,Per User,13920.0,,True,Unlimited,50,Within Recorded Limit,696000.0,696000.0
+P082,S021,Box,Cloud Storage,Business,Per User,13920.0,,True,Unlimited,100,Within Recorded Limit,1392000.0,1392000.0
+P083,S021,Box,Cloud Storage,Business Plus,Per User,23760.0,,True,Unlimited,5,Within Recorded Limit,118800.0,118800.0
+P083,S021,Box,Cloud Storage,Business Plus,Per User,23760.0,,True,Unlimited,10,Within Recorded Limit,237600.0,237600.0
+P083,S021,Box,Cloud Storage,Business Plus,Per User,23760.0,,True,Unlimited,25,Within Recorded Limit,594000.0,594000.0
+P083,S021,Box,Cloud Storage,Business Plus,Per User,23760.0,,True,Unlimited,50,Within Recorded Limit,1188000.0,1188000.0
+P083,S021,Box,Cloud Storage,Business Plus,Per User,23760.0,,True,Unlimited,100,Within Recorded Limit,2376000.0,2376000.0
+P084,S021,Box,Cloud Storage,Enterprise,Per User,32760.0,,True,Unlimited,5,Within Recorded Limit,163800.0,163800.0
+P084,S021,Box,Cloud Storage,Enterprise,Per User,32760.0,,True,Unlimited,10,Within Recorded Limit,327600.0,327600.0
+P084,S021,Box,Cloud Storage,Enterprise,Per User,32760.0,,True,Unlimited,25,Within Recorded Limit,819000.0,819000.0
+P084,S021,Box,Cloud Storage,Enterprise,Per User,32760.0,,True,Unlimited,50,Within Recorded Limit,1638000.0,1638000.0
+P084,S021,Box,Cloud Storage,Enterprise,Per User,32760.0,,True,Unlimited,100,Within Recorded Limit,3276000.0,3276000.0
+P085,S021,Box,Cloud Storage,Enterprise Plus,Per User,46800.0,,True,Unlimited,5,Within Recorded Limit,234000.0,234000.0
+P085,S021,Box,Cloud Storage,Enterprise Plus,Per User,46800.0,,True,Unlimited,10,Within Recorded Limit,468000.0,468000.0
+P085,S021,Box,Cloud Storage,Enterprise Plus,Per User,46800.0,,True,Unlimited,25,Within Recorded Limit,1170000.0,1170000.0
+P085,S021,Box,Cloud Storage,Enterprise Plus,Per User,46800.0,,True,Unlimited,50,Within Recorded Limit,2340000.0,2340000.0
+P085,S021,Box,Cloud Storage,Enterprise Plus,Per User,46800.0,,True,Unlimited,100,Within Recorded Limit,4680000.0,4680000.0
+P096,S024,Claude,AI Tools,Pro,Per User,23999.04,1,False,Recorded Limit,5,Exceeds Recorded Limit,119995.2,
+P096,S024,Claude,AI Tools,Pro,Per User,23999.04,1,False,Recorded Limit,10,Exceeds Recorded Limit,239990.4,
+P096,S024,Claude,AI Tools,Pro,Per User,23999.04,1,False,Recorded Limit,25,Exceeds Recorded Limit,599976.0,
+P096,S024,Claude,AI Tools,Pro,Per User,23999.04,1,False,Recorded Limit,50,Exceeds Recorded Limit,1199952.0,
+P096,S024,Claude,AI Tools,Pro,Per User,23999.04,1,False,Recorded Limit,100,Exceeds Recorded Limit,2399904.0,
+P100,S025,Perplexity,AI Tools,Pro,Per User,18360.0,1,False,Recorded Limit,5,Exceeds Recorded Limit,91800.0,
+P100,S025,Perplexity,AI Tools,Pro,Per User,18360.0,1,False,Recorded Limit,10,Exceeds Recorded Limit,183600.0,
+P100,S025,Perplexity,AI Tools,Pro,Per User,18360.0,1,False,Recorded Limit,25,Exceeds Recorded Limit,459000.0,
+P100,S025,Perplexity,AI Tools,Pro,Per User,18360.0,1,False,Recorded Limit,50,Exceeds Recorded Limit,918000.0,
+P100,S025,Perplexity,AI Tools,Pro,Per User,18360.0,1,False,Recorded Limit,100,Exceeds Recorded Limit,1836000.0,
+P101,S025,Perplexity,AI Tools,Max,Per User,180360.0,1,False,Recorded Limit,5,Exceeds Recorded Limit,901800.0,
+P101,S025,Perplexity,AI Tools,Max,Per User,180360.0,1,False,Recorded Limit,10,Exceeds Recorded Limit,1803600.0,
+P101,S025,Perplexity,AI Tools,Max,Per User,180360.0,1,False,Recorded Limit,25,Exceeds Recorded Limit,4509000.0,
+P101,S025,Perplexity,AI Tools,Max,Per User,180360.0,1,False,Recorded Limit,50,Exceeds Recorded Limit,9018000.0,
+P101,S025,Perplexity,AI Tools,Max,Per User,180360.0,1,False,Recorded Limit,100,Exceeds Recorded Limit,18036000.0,
+P103,S026,Grammarly,AI Tools,Plus,Per User,4704.0,,False,Unknown,5,Requires Verification,23520.0,
+P103,S026,Grammarly,AI Tools,Plus,Per User,4704.0,,False,Unknown,10,Requires Verification,47040.0,
+P103,S026,Grammarly,AI Tools,Plus,Per User,4704.0,,False,Unknown,25,Requires Verification,117600.0,
+P103,S026,Grammarly,AI Tools,Plus,Per User,4704.0,,False,Unknown,50,Requires Verification,235200.0,
+P103,S026,Grammarly,AI Tools,Plus,Per User,4704.0,,False,Unknown,100,Requires Verification,470400.0,
+P106,S027,HubSpot,CRM,Marketing Hub Starter,Per User,7020.0,,False,Unknown,5,Requires Verification,35100.0,
+P106,S027,HubSpot,CRM,Marketing Hub Starter,Per User,7020.0,,False,Unknown,10,Requires Verification,70200.0,
+P106,S027,HubSpot,CRM,Marketing Hub Starter,Per User,7020.0,,False,Unknown,25,Requires Verification,175500.0,
+P106,S027,HubSpot,CRM,Marketing Hub Starter,Per User,7020.0,,False,Unknown,50,Requires Verification,351000.0,
+P106,S027,HubSpot,CRM,Marketing Hub Starter,Per User,7020.0,,False,Unknown,100,Requires Verification,702000.0,
+P111,S028,Salesforce,CRM,Starter Suite,Per User,27000.0,,False,Unknown,5,Requires Verification,135000.0,
+P111,S028,Salesforce,CRM,Starter Suite,Per User,27000.0,,False,Unknown,10,Requires Verification,270000.0,
+P111,S028,Salesforce,CRM,Starter Suite,Per User,27000.0,,False,Unknown,25,Requires Verification,675000.0,
+P111,S028,Salesforce,CRM,Starter Suite,Per User,27000.0,,False,Unknown,50,Requires Verification,1350000.0,
+P111,S028,Salesforce,CRM,Starter Suite,Per User,27000.0,,False,Unknown,100,Requires Verification,2700000.0,
+P112,S028,Salesforce,CRM,Pro Suite,Per User,108000.0,,False,Unknown,5,Requires Verification,540000.0,
+P112,S028,Salesforce,CRM,Pro Suite,Per User,108000.0,,False,Unknown,10,Requires Verification,1080000.0,
+P112,S028,Salesforce,CRM,Pro Suite,Per User,108000.0,,False,Unknown,25,Requires Verification,2700000.0,
+P112,S028,Salesforce,CRM,Pro Suite,Per User,108000.0,,False,Unknown,50,Requires Verification,5400000.0,
+P112,S028,Salesforce,CRM,Pro Suite,Per User,108000.0,,False,Unknown,100,Requires Verification,10800000.0,
+P113,S028,Salesforce,CRM,Core,Per User,210600.0,,False,Unknown,5,Requires Verification,1053000.0,
+P113,S028,Salesforce,CRM,Core,Per User,210600.0,,False,Unknown,10,Requires Verification,2106000.0,
+P113,S028,Salesforce,CRM,Core,Per User,210600.0,,False,Unknown,25,Requires Verification,5265000.0,
+P113,S028,Salesforce,CRM,Core,Per User,210600.0,,False,Unknown,50,Requires Verification,10530000.0,
+P113,S028,Salesforce,CRM,Core,Per User,210600.0,,False,Unknown,100,Requires Verification,21060000.0,
+P114,S028,Salesforce,CRM,Advanced,Per User,426600.0,,False,Unknown,5,Requires Verification,2133000.0,
+P114,S028,Salesforce,CRM,Advanced,Per User,426600.0,,False,Unknown,10,Requires Verification,4266000.0,
+P114,S028,Salesforce,CRM,Advanced,Per User,426600.0,,False,Unknown,25,Requires Verification,10665000.0,
+P114,S028,Salesforce,CRM,Advanced,Per User,426600.0,,False,Unknown,50,Requires Verification,21330000.0,
+P114,S028,Salesforce,CRM,Advanced,Per User,426600.0,,False,Unknown,100,Requires Verification,42660000.0,
+P115,S028,Salesforce,CRM,Max,Per User,594000.0,,False,Unknown,5,Requires Verification,2970000.0,
+P115,S028,Salesforce,CRM,Max,Per User,594000.0,,False,Unknown,10,Requires Verification,5940000.0,
+P115,S028,Salesforce,CRM,Max,Per User,594000.0,,False,Unknown,25,Requires Verification,14850000.0,
+P115,S028,Salesforce,CRM,Max,Per User,594000.0,,False,Unknown,50,Requires Verification,29700000.0,
+P115,S028,Salesforce,CRM,Max,Per User,594000.0,,False,Unknown,100,Requires Verification,59400000.0,
+P116,S029,Zoho CRM,CRM,Standard,Per User,9600.0,,False,Unknown,5,Requires Verification,48000.0,
+P116,S029,Zoho CRM,CRM,Standard,Per User,9600.0,,False,Unknown,10,Requires Verification,96000.0,
+P116,S029,Zoho CRM,CRM,Standard,Per User,9600.0,,False,Unknown,25,Requires Verification,240000.0,
+P116,S029,Zoho CRM,CRM,Standard,Per User,9600.0,,False,Unknown,50,Requires Verification,480000.0,
+P116,S029,Zoho CRM,CRM,Standard,Per User,9600.0,,False,Unknown,100,Requires Verification,960000.0,
+P117,S029,Zoho CRM,CRM,Professional,Per User,16800.0,,False,Unknown,5,Requires Verification,84000.0,
+P117,S029,Zoho CRM,CRM,Professional,Per User,16800.0,,False,Unknown,10,Requires Verification,168000.0,
+P117,S029,Zoho CRM,CRM,Professional,Per User,16800.0,,False,Unknown,25,Requires Verification,420000.0,
+P117,S029,Zoho CRM,CRM,Professional,Per User,16800.0,,False,Unknown,50,Requires Verification,840000.0,
+P117,S029,Zoho CRM,CRM,Professional,Per User,16800.0,,False,Unknown,100,Requires Verification,1680000.0,
+P118,S029,Zoho CRM,CRM,Enterprise,Per User,28800.0,,False,Unknown,5,Requires Verification,144000.0,
+P118,S029,Zoho CRM,CRM,Enterprise,Per User,28800.0,,False,Unknown,10,Requires Verification,288000.0,
+P118,S029,Zoho CRM,CRM,Enterprise,Per User,28800.0,,False,Unknown,25,Requires Verification,720000.0,
+P118,S029,Zoho CRM,CRM,Enterprise,Per User,28800.0,,False,Unknown,50,Requires Verification,1440000.0,
+P118,S029,Zoho CRM,CRM,Enterprise,Per User,28800.0,,False,Unknown,100,Requires Verification,2880000.0,
+P119,S029,Zoho CRM,CRM,Ultimate,Per User,31200.0,,False,Unknown,5,Requires Verification,156000.0,
+P119,S029,Zoho CRM,CRM,Ultimate,Per User,31200.0,,False,Unknown,10,Requires Verification,312000.0,
+P119,S029,Zoho CRM,CRM,Ultimate,Per User,31200.0,,False,Unknown,25,Requires Verification,780000.0,
+P119,S029,Zoho CRM,CRM,Ultimate,Per User,31200.0,,False,Unknown,50,Requires Verification,1560000.0,
+P119,S029,Zoho CRM,CRM,Ultimate,Per User,31200.0,,False,Unknown,100,Requires Verification,3120000.0,
+P120,S030,Freshsales,CRM,Growth,Per User,8988.0,,False,Unknown,5,Requires Verification,44940.0,
+P120,S030,Freshsales,CRM,Growth,Per User,8988.0,,False,Unknown,10,Requires Verification,89880.0,
+P120,S030,Freshsales,CRM,Growth,Per User,8988.0,,False,Unknown,25,Requires Verification,224700.0,
+P120,S030,Freshsales,CRM,Growth,Per User,8988.0,,False,Unknown,50,Requires Verification,449400.0,
+P120,S030,Freshsales,CRM,Growth,Per User,8988.0,,False,Unknown,100,Requires Verification,898800.0,
+P121,S030,Freshsales,CRM,Pro,Per User,38868.0,,False,Unknown,5,Requires Verification,194340.0,
+P121,S030,Freshsales,CRM,Pro,Per User,38868.0,,False,Unknown,10,Requires Verification,388680.0,
+P121,S030,Freshsales,CRM,Pro,Per User,38868.0,,False,Unknown,25,Requires Verification,971700.0,
+P121,S030,Freshsales,CRM,Pro,Per User,38868.0,,False,Unknown,50,Requires Verification,1943400.0,
+P121,S030,Freshsales,CRM,Pro,Per User,38868.0,,False,Unknown,100,Requires Verification,3886800.0,
+P122,S030,Freshsales,CRM,Enterprise,Per User,58788.0,,False,Unknown,5,Requires Verification,293940.0,
+P122,S030,Freshsales,CRM,Enterprise,Per User,58788.0,,False,Unknown,10,Requires Verification,587880.0,
+P122,S030,Freshsales,CRM,Enterprise,Per User,58788.0,,False,Unknown,25,Requires Verification,1469700.0,
+P122,S030,Freshsales,CRM,Enterprise,Per User,58788.0,,False,Unknown,50,Requires Verification,2939400.0,
+P122,S030,Freshsales,CRM,Enterprise,Per User,58788.0,,False,Unknown,100,Requires Verification,5878800.0,
